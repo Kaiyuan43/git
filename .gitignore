@@ -1,0 +1,80 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java
+*.class
+*.jar
+*.war
+target/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.out
+*.app
+Debug/
+Release/
+
+# Archives & Large files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.iso
+
+# Documents (personal)
+*.docx
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# VM / Large apps
+VMware/
+*.vmdk
+*.vmem
